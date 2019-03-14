@@ -16,7 +16,9 @@ This means `23 * 0,5 = 11,5` hours per week from total per week
 ## Representation hours
 
 Thursday from `08:30` till `14:30` counts `6` hours
+
 Friday Project from `08:30` till `11:50` counts `3,3` hours
+
 Friday after Project form `12:00` till `16:00` counts `4` hours
 
 Total of `6 + 3,3 + 4 = 13,3` hours Schoolwork
