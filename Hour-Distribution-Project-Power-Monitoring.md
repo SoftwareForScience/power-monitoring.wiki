@@ -1,1 +1,1 @@
-Project Software for Science Number of ECTS: '14' see [Study Guide SFS](https://minoren.mijnhva.nl/Paginas/Software-for-Science.aspx?wid=WebPartWPQ2&ft=software)
+Project Software for Science Number of ECTS: `14` see [Study Guide SFS](https://minoren.mijnhva.nl/Paginas/Software-for-Science.aspx?wid=WebPartWPQ2&ft=software)
