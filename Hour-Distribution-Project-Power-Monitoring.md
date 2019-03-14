@@ -23,5 +23,5 @@ Friday after Project form `12:00` till `16:00` counts `4` hours
 
 Total of `6 + 3,3 + 4 = 13,3` hours Schoolwork
 
-The other remain hours will be justified via Toggl
+The other remain (homework) hours will be justified via Toggl
 
