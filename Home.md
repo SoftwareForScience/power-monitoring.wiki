@@ -5,7 +5,7 @@
 
 ## Private (Login on Gitlab Required)
 * [Cooperation agreement](https://gitlab.twizzel.net/hva/sfs-power-monitoring/wikis/Cooperation-agreement)
-* [Standup Presentations](https://gitlab.twizzel.net/hva/sfs-power-monitoring/wikis/Standups)
+* [LaTex Beams](https://gitlab.twizzel.net/hva/sfs-power-monitoring/wikis/latex-beams)
 * [Hour Distribution Project Power Monitoring](https://gitlab.twizzel.net/hva/sfs-power-monitoring/wikis/Hour-Distribution-Project-Power-Monitoring)
 * [Learning Goals](https://gitlab.twizzel.net/hva/sfs-power-monitoring/wikis/Learning-Goals)
 * [Team Blog](https://gitlab.twizzel.net/hva/sfs-power-monitoring/wikis/Blog)
